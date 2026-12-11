@@ -35,3 +35,4 @@ Three verdicts, and nothing else: **ALLOW**, **REFUSE**, **ASK_OWNER**.
 
 Each page states its own limit next to its result. Where there is no denominator, no rate is
 claimed.
+
